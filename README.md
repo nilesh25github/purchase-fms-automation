@@ -1,5 +1,7 @@
 # Purchase FMS | From indent to inventory
 
+**[Email me](mailto:nileshenh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nilesh-s-94b448200) · [Download résumé](https://github.com/nilesh25github/nilesh25github/raw/refs/heads/main/Nilesh-Sharma-Resume.pdf)**
+
 **Nilesh Sharma · Google Apps Script · Business automation**
 
 I designed this workflow to answer three questions across purchasing, quality and warehouse teams. What is still due from the vendor? What failed inspection? What can enter stock?
@@ -90,3 +92,11 @@ flowchart TD
 [Open the live Purchase FMS demo](https://script.google.com/macros/s/AKfycbwUvo3YE47GdeThxByeKvy85NsLI5KEYn2Pg5DpsyknjAjyOHvY7L1I0uKux8n6P3IfOA/exec) · Sign-in required · [Request a walkthrough on LinkedIn](https://www.linkedin.com/in/nilesh-s-94b448200)
 
 The quantities in the walkthrough are illustrative. This gallery documents the original application. It contains no production source code.
+
+## Let's connect
+
+Open to full-time, remote and freelance opportunities in analytics, BI and business automation.
+
+**[Email me](mailto:nileshenh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nilesh-s-94b448200) · [Download résumé](https://github.com/nilesh25github/nilesh25github/raw/refs/heads/main/Nilesh-Sharma-Resume.pdf)**
+
+Email: nileshenh@gmail.com
