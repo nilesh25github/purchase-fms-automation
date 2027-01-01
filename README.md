@@ -4,6 +4,14 @@
 
 **Nilesh Sharma · Google Apps Script · Business automation**
 
+## 🎬 Complete Purchase FMS Demo
+
+Follow a sample order from purchase request through inspection to inventory, with English narration. No app login is required.
+
+https://github.com/user-attachments/assets/8f08d522-6724-480c-b7c1-2b1dff496c4d
+
+[Download the full video demo (MP4, 14:21)](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
+
 I designed this workflow to answer three questions across purchasing, quality and warehouse teams. What is still due from the vendor? What failed inspection? What can enter stock?
 
 ## Purchase process flow
@@ -26,13 +34,7 @@ flowchart TD
  style K fill:#ffe5eb,stroke:#953454,color:#551531
 ```
 
-## 🎬 Complete Purchase FMS Demo
 
-Follow a sample order from purchase request through inspection to inventory, with English narration. No app login is required.
-
-https://github.com/user-attachments/assets/8f08d522-6724-480c-b7c1-2b1dff496c4d
-
-[Download the full video demo (MP4, 14:21)](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
 
 ## Application screenshots
 
