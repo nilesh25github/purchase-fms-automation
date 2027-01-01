@@ -10,6 +10,12 @@ I designed this workflow to answer three questions across purchasing, quality an
 
 Follow a sample order from purchase request through inspection to inventory, with English narration. No app login is required.
 
+
+
+https://github.com/user-attachments/assets/8f08d522-6724-480c-b7c1-2b1dff496c4d
+
+
+
 [Download the full video demo (MP4, 14:21)](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
 
 ## 1. Purchase dashboard
