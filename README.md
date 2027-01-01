@@ -6,13 +6,11 @@
 
 I designed this workflow to answer three questions across purchasing, quality and warehouse teams. What is still due from the vendor? What failed inspection? What can enter stock?
 
-## Watch the 63-second walkthrough
+## 🎬 Complete Purchase FMS Demo
 
-**No login needed.** See how a sample order moves from a purchase request to inspection and inventory. The video is silent and includes on-screen explanations.
+Follow a sample order from purchase request through inspection to inventory, with English narration. No app login is required.
 
-https://github.com/user-attachments/assets/0322dfc4-b196-481a-b58b-185d3158bdd3
-
-[Download the MP4](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
+[Download the full video demo (MP4, 14:21)](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
 
 ## 1. Purchase dashboard
 
