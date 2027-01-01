@@ -6,90 +6,91 @@
 
 I designed this workflow to answer three questions across purchasing, quality and warehouse teams. What is still due from the vendor? What failed inspection? What can enter stock?
 
+## Purchase process flow
+
+```mermaid
+flowchart TD
+ A[Raise an indent] --> B[Create a purchase order]
+ B --> C[Confirm delivery with the supplier]
+ C --> D[Record goods received at the gate]
+ D -->|Balance still due| C
+ D -->|Delivered units| E[Check invoice and match goods to order]
+ E --> F[Record the bill and allocate a lot]
+ F --> G{Quality inspection}
+ G -->|Accepted| H[Label, barcode and tag]
+ H --> I[Assign a shelf and update inventory]
+ G -->|Rejected| J[Prepare a vendor return]
+ J --> K[Review the debit note]
+ style G fill:#fff1ca,stroke:#ae7712,color:#352308
+ style I fill:#daf4e7,stroke:#217449,color:#103e29
+ style K fill:#ffe5eb,stroke:#953454,color:#551531
+```
+
 ## 🎬 Complete Purchase FMS Demo
 
 Follow a sample order from purchase request through inspection to inventory, with English narration. No app login is required.
 
-
-
 https://github.com/user-attachments/assets/8f08d522-6724-480c-b7c1-2b1dff496c4d
-
-
 
 [Download the full video demo (MP4, 14:21)](https://github.com/nilesh25github/purchase-fms-automation/raw/refs/heads/main/walkthrough.mp4)
 
-## 1. Purchase dashboard
+## Application screenshots
 
-Compare purchase requests, orders, receipts and pending approvals before reviewing individual orders.
+Click any screenshot to open the full-size view.
 
-![Purchase dashboard](01.jpg)
+### 1. Purchase dashboard
 
-## 2. Raise an indent
+Compare requests, purchase orders, receipts and pending approvals. The chart shows the value of orders by vendor.
 
-Start a request with a delivery location. Add the materials and quantities the team needs.
+[![Purchase dashboard with Purchase FMS navigation](fms-1.png)](fms-1.png)
 
-![Raise an indent](02.jpg)
+### 2. Raise an indent
 
-## 3. Create a purchase order
+Choose a delivery location, enter the material and quantity, then assign the next step.
 
-Choose a vendor and review pending indents. The form also supports additional material lines.
+[![Raise an indent with Purchase FMS navigation](fms-2.png)](fms-2.png)
 
-![Create a purchase order](03.jpg)
+### 3. Create a purchase order
 
-## 4. Follow up with suppliers
+Select a vendor and review pending indents, rates and taxes before issuing the order.
 
-Filter the queue to compare planned dates, pending quantities and follow-up status.
+[![Create a purchase order with Purchase FMS navigation](fms-3.png)](fms-3.png)
 
-![Follow up with suppliers](04.jpg)
+### 4. Follow up with suppliers
 
-## 5. Receive materials at the gate
+Compare promised delivery dates with outstanding quantities and prioritize overdue orders.
 
-Select a vendor to find pending orders. In our example, 92 of 100 ordered units arrive.
+[![Follow up with suppliers with Purchase FMS navigation](fms-4.png)](fms-4.png)
 
-![Receive materials at the gate](05.jpg)
+### 5. Receive materials at the gate
 
-## 6. Check quality by lot
+Record how many units arrived against each order. If 50 of 250 units arrive, the supplier still owes 200.
 
-Inspect each lot. If six units fail inspection, only 86 of the 92 received units are ready for stock.
+[![Receive materials at the gate with Purchase FMS navigation](fms-5.png)](fms-5.png)
 
-![Check quality by lot](06.jpg)
+### 6. Check quality by lot
 
-## 7. Prepare a vendor return
+Record rejected units and the reason for rejection. In a sample lot of 100, rejecting 10 leaves 90 for inventory.
 
-Separate the six rejected units from the eight still due. Review the return queue for the rejected material.
+[![Check quality by lot with Purchase FMS navigation](fms-6.png)](fms-6.png)
 
-![Prepare a vendor return](07.jpg)
+### 7. Prepare a vendor return
 
-## 8. Review debit notes
+Filter by vendor to find rejected goods awaiting return. This vendor has no pending returns.
 
-Accounts checks pending debit notes. A return and an undelivered quantity need separate follow-up.
+[![Prepare a vendor return with Purchase FMS navigation](fms-7.png)](fms-7.png)
 
-![Review debit notes](08.jpg)
+### 8. Review debit notes
 
-## 9. Assign shelves and receive stock
+Accounts can review rejected quantities and see which debit notes are overdue.
 
-After labelling, barcoding and tagging, assign a shelf to the 86 accepted units.
+[![Review debit notes with Purchase FMS navigation](fms-8.png)](fms-8.png)
 
-![Assign shelves and receive stock](09.jpg)
+### 9. Assign shelves and receive stock
 
-## Workflow
+The warehouse team assigns accepted goods to a shelf. The completed view shows who handled the batch and when.
 
-
-
-```mermaid
-flowchart TD
- A[Raise indent] --> B[Create purchase order]
- B --> C[Vendor communication and follow-up]
- C --> D[Gate receipt including partial deliveries]
- D --> E[Check invoice and compare goods with PO]
- E --> F[Record purchase bill]
- F --> G[Allocate lot and check quality]
- G -->|Rejected| H[Prepare return to vendor]
- H --> I[Debit note review]
- G -->|Accepted| J[Label, barcode and tag]
- J --> K[Assign shelf and move into inventory]
-```
-
+[![Assign shelves and receive stock with Purchase FMS navigation](fms-9.png)](fms-9.png)
 
 ## Live application
 
